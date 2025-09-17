@@ -1,0 +1,100 @@
+﻿using System;
+using Microsoft.EntityFrameworkCore.Migrations;
+
+#nullable disable
+
+namespace AppData.Migrations
+{
+    public partial class THANGDAY : Migration
+    {
+        protected override void Up(MigrationBuilder migrationBuilder)
+        {
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("0346fbdd-4286-42b4-8f6e-9f0b899efc21"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 57, 44, 206, DateTimeKind.Local).AddTicks(2105));
+
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("15fef17d-088b-4b3b-a5a6-bd8760296809"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 57, 44, 206, DateTimeKind.Local).AddTicks(2110));
+
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("41d68bd1-81a2-402a-bcfe-7f112549cf2e"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 57, 44, 206, DateTimeKind.Local).AddTicks(2101));
+
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("ca7a8e83-4be8-427d-a469-dd7fb29a8f3f"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 57, 44, 206, DateTimeKind.Local).AddTicks(2116));
+
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("e4e59bc3-b004-4ab9-b2bd-5109bf62be8d"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 57, 44, 206, DateTimeKind.Local).AddTicks(2095));
+
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("eae74b1d-75cd-45bb-aecd-1f8d5dc7e171"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 57, 44, 206, DateTimeKind.Local).AddTicks(2069));
+        }
+
+        protected override void Down(MigrationBuilder migrationBuilder)
+        {
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("0346fbdd-4286-42b4-8f6e-9f0b899efc21"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 54, 56, 633, DateTimeKind.Local).AddTicks(9167));
+
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("15fef17d-088b-4b3b-a5a6-bd8760296809"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 54, 56, 633, DateTimeKind.Local).AddTicks(9170));
+
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("41d68bd1-81a2-402a-bcfe-7f112549cf2e"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 54, 56, 633, DateTimeKind.Local).AddTicks(9163));
+
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("ca7a8e83-4be8-427d-a469-dd7fb29a8f3f"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 54, 56, 633, DateTimeKind.Local).AddTicks(9176));
+
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("e4e59bc3-b004-4ab9-b2bd-5109bf62be8d"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 54, 56, 633, DateTimeKind.Local).AddTicks(9158));
+
+            migrationBuilder.UpdateData(
+                table: "ChiTietSanPham",
+                keyColumn: "ID",
+                keyValue: new Guid("eae74b1d-75cd-45bb-aecd-1f8d5dc7e171"),
+                column: "NgayTao",
+                value: new DateTime(2025, 8, 7, 0, 54, 56, 633, DateTimeKind.Local).AddTicks(9132));
+        }
+    }
+}
